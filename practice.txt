@@ -1,2 +1,3 @@
 i am learning git and linux 
 
+hi welcome to linux 
